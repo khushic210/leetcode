@@ -15,11 +15,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/khushic210/leetcode/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/khushic210/leetcode/tree/master/0010-regular-expression-matching) |
 | [0206-reverse-linked-list](https://github.com/khushic210/leetcode/tree/master/0206-reverse-linked-list) |
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/khushic210/leetcode/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/khushic210/leetcode/tree/master/0206-reverse-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/khushic210/leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Two Pointers
@@ -111,4 +113,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/khushic210/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/khushic210/leetcode/tree/master/0724-find-pivot-index) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/khushic210/leetcode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
